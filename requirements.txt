@@ -1,5 +1,4 @@
 pandas==2.2.3
 requests==2.32.3
 openai>=2.0.0
-git+https://github.com/baselsm/tvdatafeed.git
-
+tvdatafeed-enhanced==2.2.1
